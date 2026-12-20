@@ -1,4 +1,4 @@
--- 128: Keep five reporting views server-only.
+-- 132: Keep five reporting views server-only.
 --
 -- These views are owned by postgres without security_invoker, so they read their tables with the
 -- owner's rights and bypass row-level security. Supabase's default privileges gave anon and
